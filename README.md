@@ -21,7 +21,8 @@
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [**TmuxLive**](https://tmuxlive.github.io/tmuxlive/) · [código](https://github.com/TmuxLive/tmuxlive) | App desktop que abre sessões tmux de várias VPSes em abas, por HTTPS e sem SSH. A aba reconecta sozinha se a conexão cair. Código aberto (MIT). | Rust, tmux |
-| **JayV Coder** | Plataforma desktop multiagente de IA para programação, que orquestra Claude, Codex e Copilot, com roteamento de modelos, permissões, custos e validações automáticas. | Tauri, Rust, Supabase, Stripe, Next.js |
+| **JayV Coder** · [código](https://github.com/JayV-Coder/jayv-coder) | Plataforma desktop multiagente de IA para programação, que orquestra Claude, Codex e Copilot, com roteamento de modelos, permissões, custos e validações automáticas. | Tauri, Rust, Supabase, Stripe, Next.js |
+| **JayV Doctor** · [código](https://github.com/JayV-Coder/jayv-doctor) | SaaS B2B que diagnostica falhas em integrações corporativas (SAP, Salesforce, Google Cloud) com regras determinísticas, RAG e LLM. Em desenvolvimento. | Python, FastAPI, Supabase, pgvector, Terraform |
 | **OneKey** | Check-in digital para hotelaria, da concepção à entrega, com reconhecimento facial. | React Native, AWS, Rekognition, DynamoDB |
 | **Meu Emissor** | Plataforma criada do zero para automatizar a emissão de documentos. | React, Supabase, RabbitMQ, Python |
 
